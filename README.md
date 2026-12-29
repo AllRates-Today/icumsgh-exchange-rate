@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-22 by Ghana Revenue Authority (Customs) — 30 rates. Updated 2026-12-22.</summary>
+<summary>Table as text: published 2026-12-29 by Ghana Revenue Authority (Customs) — 30 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
