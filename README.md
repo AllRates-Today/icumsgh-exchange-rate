@@ -32,40 +32,40 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-29 by Ghana Revenue Authority (Customs) — 30 rates. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-30 by Ghana Revenue Authority (Customs) — 30 rates. Updated 2026-12-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | GHS | buy | 7.7636 |
-| AUD | GHS | sell | 7.7636 |
-| CAD | GHS | buy | 8.3207 |
-| CAD | GHS | sell | 8.3207 |
-| CHF | GHS | buy | 13.8124 |
-| CHF | GHS | sell | 13.8124 |
-| CNY | GHS | buy | 1.7903 |
-| CNY | GHS | sell | 1.7903 |
-| DKK | GHS | buy | 1.715 |
-| DKK | GHS | sell | 1.715 |
-| EUR | GHS | buy | 12.8208 |
-| EUR | GHS | sell | 12.8208 |
-| GBP | GHS | buy | 15.3401 |
-| GBP | GHS | sell | 15.3401 |
-| JPY | GHS | buy | 0.0743 |
-| JPY | GHS | sell | 0.0743 |
-| NGN | GHS | buy | 0.0086 |
-| NGN | GHS | sell | 0.0086 |
-| NOK | GHS | buy | 1.202 |
-| NOK | GHS | sell | 1.202 |
-| NZD | GHS | buy | 6.4275 |
-| NZD | GHS | sell | 6.4275 |
-| SEK | GHS | buy | 1.1381 |
-| SEK | GHS | sell | 1.1381 |
-| USD | GHS | buy | 12.006 |
-| USD | GHS | sell | 12.006 |
+| AUD | GHS | buy | 7.7872 |
+| AUD | GHS | sell | 7.7872 |
+| CAD | GHS | buy | 8.323 |
+| CAD | GHS | sell | 8.323 |
+| CHF | GHS | buy | 13.8238 |
+| CHF | GHS | sell | 13.8238 |
+| CNY | GHS | buy | 1.7873 |
+| CNY | GHS | sell | 1.7873 |
+| DKK | GHS | buy | 1.7095 |
+| DKK | GHS | sell | 1.7095 |
+| EUR | GHS | buy | 12.7796 |
+| EUR | GHS | sell | 12.7796 |
+| GBP | GHS | buy | 15.2601 |
+| GBP | GHS | sell | 15.2601 |
+| JPY | GHS | buy | 0.0737 |
+| JPY | GHS | sell | 0.0737 |
+| NGN | GHS | buy | 0.0085 |
+| NGN | GHS | sell | 0.0085 |
+| NOK | GHS | buy | 1.1997 |
+| NOK | GHS | sell | 1.1997 |
+| NZD | GHS | buy | 6.4398 |
+| NZD | GHS | sell | 6.4398 |
+| SEK | GHS | buy | 1.1371 |
+| SEK | GHS | sell | 1.1371 |
+| USD | GHS | buy | 11.936 |
+| USD | GHS | sell | 11.936 |
 | XOF | GHS | buy | 0.0195 |
 | XOF | GHS | sell | 0.0195 |
-| ZAR | GHS | buy | 0.6753 |
-| ZAR | GHS | sell | 0.6753 |
+| ZAR | GHS | buy | 0.6736 |
+| ZAR | GHS | sell | 0.6736 |
 
 </details>
 
